@@ -1,0 +1,20 @@
+# Keil MDK build outputs
+MDK/Objects/
+MDK/Listings/
+MDK/*.uvguix.*
+MDK/JLinkLog.txt
+MDK/build_output.txt
+MDK/flash_log.txt
+MDK/build_log.txt
+*.axf
+*.hex
+*.dep
+
+# Editor / IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temp files
+check_probe.py
