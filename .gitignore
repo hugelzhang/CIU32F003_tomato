@@ -18,3 +18,6 @@ MDK/build_log.txt
 
 # Temp files
 check_probe.py
+*.png
+*.jpeg
+*_output*.txt
