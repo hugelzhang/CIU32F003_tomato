@@ -18,8 +18,8 @@ extern "C" {
 #endif
 
 /* ---- 参数 ---- */
-#define TOMATO_WORK_SEC   60U      /* 工作 60 秒 */
-#define TOMATO_BREAK_SEC  20U      /* 休息 20 秒 */
+#define TOMATO_WORK_SEC   1500U    /* 工作 25 分钟 */
+#define TOMATO_BREAK_SEC  300U     /* 休息  5 分钟 */
 #define TOMATO_TICK_1S    100000U  /* 1 秒对应的 loop tick */
 
 /* ---- 命令 ---- */
