@@ -2,7 +2,7 @@
 /**
 * @file               common.h
 * @author             MCU Ecosystem Development Team
-* @brief              COMMONÍ·ÎÄ¼þ¡£
+* @brief              COMMONÍ·ï¿½Ä¼ï¿½ï¿½ï¿½
 *                           
 *
 **************************************************************************************************
@@ -12,7 +12,7 @@
 **************************************************************************************************
 */
 
-/* ±ÜÃâÍ·ÎÄ¼þÖØ¸´ÒýÓÃ */
+/* ï¿½ï¿½ï¿½ï¿½Í·ï¿½Ä¼ï¿½ï¿½Ø¸ï¿½ï¿½ï¿½ï¿½ï¿½ */
 #ifndef COMMON_H
 #define COMMON_H
 
@@ -28,6 +28,8 @@ void system_clock_config(void);
 void gpio_init(void);
 void uart_init(void);
 void nvic_init(void);
+void systick_init(void);
+uint32_t get_systick_ms(void);
     
 #ifdef __cplusplus
 }

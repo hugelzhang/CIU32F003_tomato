@@ -403,6 +403,61 @@
               <FileType>1</FileType>
               <FilePath>..\Source\uart_bsp.c</FilePath>
             </File>
+            <File>
+              <FileName>pir_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\pir_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>led_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\led_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>key_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\key_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>tomato.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\tomato.c</FilePath>
+            </File>
+            <File>
+              <FileName>pwm_dac.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\pwm_dac.c</FilePath>
+            </File>
+            <File>
+              <FileName>adc_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\adc_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>relay_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\relay_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>vib_bsp.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\vib_bsp.c</FilePath>
+            </File>
+            <File>
+              <FileName>seg_display.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\seg_display.c</FilePath>
+            </File>
+            <File>
+              <FileName>seg_display2.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\Source\seg_display2.c</FilePath>
+            </File>
+            <File>
+              <FileName>seg2_pin_config.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>..\Include\seg2_pin_config.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
